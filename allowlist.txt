@@ -8,3 +8,11 @@
 
 ! Alpaca brokerage - hagezi spam-tlds blocks the whole .markets TLD
 @@||alpaca.markets^
+
+! Facebook app API - Marketplace needs it; hagezi ultimate blocks it
+@@||graph.facebook.com^
+@@||b-graph.facebook.com^
+@@||graph-fallback.facebook.com^
+@@||b-graph-fallback.facebook.com^
+@@||web.facebook.com^
+@@||web-fallback.facebook.com^
