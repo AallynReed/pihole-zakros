@@ -1,0 +1,7 @@
+[Unit]
+Description=Pi-hole gravity update
+After=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/docker exec pihole pihole -g
