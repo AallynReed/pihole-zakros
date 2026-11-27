@@ -17,21 +17,6 @@
 @@||web.facebook.com^
 @@||web-fallback.facebook.com^
 
-! Legit platform apexes in phishdestroy destroylist; exact match so phishing subdomains stay blocked
-qrco.de
-sendspace.com
-limewire.com
-maya.ph
-myauto.ge
-zangi.com
-teletype.in
-taplink.cc
-lynk.id
-top4top.io
-kasserver.com
-antispamcloud.com
-dattaweb.com
-
-! Consent banners blocked by OISD; blocking them breaks sites
-api.consentjs.datagrail.io
-consent.nitrocnct.com
+! Consent banners seen in the query log, blocked by OISD; blocking them breaks sites
+@@||api.consentjs.datagrail.io^
+@@||consent.nitrocnct.com^
