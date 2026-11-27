@@ -19,6 +19,7 @@
 
 ! Santa Casa (PT state lottery) - hagezi gambling blocks it
 @@||jogossantacasa.pt^
+@@||placard.pt^
 
 ! Consent banners seen in the query log, blocked by OISD; blocking them breaks sites
 @@||api.consentjs.datagrail.io^
