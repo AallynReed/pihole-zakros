@@ -1,0 +1,4 @@
+! Applied only to the Pi-hole group "unifi-gateway" (client 10.0.0.1).
+! UniFi's built-in latency monitors; failover uses 1.1.1.1 instead.
+www.microsoft.com
+google.com
