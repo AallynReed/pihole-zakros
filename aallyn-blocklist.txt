@@ -164,3 +164,19 @@
 
 ! Scam shops impersonating real retailers
 ||raytomore.com^
+
+! Tracking and ad hosts seen in the query log, 2026-12-06
+||vtvanalytics.com^
+||p3crowd.com^
+||device.marketingcloudapis.com^
+||klarnaevt.com^
+||mc-events.pt^
+||apprevenew.com^
+||crystal-61.top^
+||stormsolar.top^
+||on-euads-o.api.leiniao.com^
+
+! Honey (PayPal) shopping extension
+||joinhoney.com^
+||honey.io^
+||honeyscience.com^
